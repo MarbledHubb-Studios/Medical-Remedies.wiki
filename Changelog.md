@@ -1,5 +1,6 @@
-# CHANGELOG | Marbled's First Aid v1.2.0.0 "Aiding Together"
+# v1.2.0.0 "Aiding Together"
 
+Marbled's First Aid v1.2.0.0 "Aiding Together"
 - Officially dropped 1.21.4 support
 - (1.21.1) Added JEI support
    - In these versions, due to some changes in NeoForge, JEI stopped showing modded brewing recipes that didn't contain potions. This has been fixed VIA a built-in JEI plugin. Thanks to Fox!
