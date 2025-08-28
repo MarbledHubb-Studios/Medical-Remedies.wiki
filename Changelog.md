@@ -1,4 +1,4 @@
-# v1.2.0.0 "Aiding Together"
+# **v1.2.0.0 "Aiding Together"**
 
 - Officially dropped 1.21.4 support
 - (1.21.1) Added JEI support
