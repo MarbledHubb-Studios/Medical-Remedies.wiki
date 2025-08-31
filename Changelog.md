@@ -15,6 +15,7 @@
 - Band-Aid now has a unique apply sound effect
 - Updated textures; Band-Aid, Bandages
 - Changed Pain Pills recipe
+- Sounds now stop if you release without fulling using an item
 - Updated advancements
    - `Tis' But A Scratch` now grants when the player actually finishes an item, not right clicking it
    - New `Medic!` advancement. Grants when the player heals another entity
