@@ -1,3 +1,7 @@
+# (1.21.1) v1.2.0.1
+
+- Fixed Medkit not healing anything
+
 # **v1.2.0.0 "Aiding Together"**
 
 - Officially dropped 1.21.4 support
